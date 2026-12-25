@@ -1,0 +1,10 @@
+# Self-activation patch for the Simple Gemini bundle.
+#
+# Installing this package as a DSH bundle inserts one Host row named
+# `dsh-plugin-gemini`. Its browser half (Settings → Gemini, the composer quota
+# pill, and the inline image_generate view) is discovered from `dsh.client` in
+# package.json. The row has no required config; the Settings page stores its
+# optional preferences and OAuth credentials under `$DSH_HOME/plugins/gemini/`.
+- insert:
+    - id: gemini
+      name: dsh-plugin-gemini

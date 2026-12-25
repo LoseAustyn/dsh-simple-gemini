@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "简单 Gemini",
+    "description": "简单 Gemini 是非官方社区插件（与 Google 无隶属关系）。通过 Google OAuth 登录具备 Gemini 权限的 Google AI 订阅账号，为 DSH 增加原生 gemini 模型提供方（文本与推理、工具调用、图片输入）和 image_generate 图片生成/参考图编辑工具；在「设置 → Gemini」管理登录、查看订阅配额与本地用量，并设置代理和默认图片模型。需要 Google AI Pro / Ultra 或其他有资格的订阅账号；实时登录与配额等尚未经真实账号验证。"
+  }
+}

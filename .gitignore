@@ -1,0 +1,18 @@
+# Dependencies (installed locally from npm)
+node_modules/
+
+# Package and tooling output
+*.tgz
+coverage/
+.DS_Store
+
+# Runtime state if ever placed inside the plugin directory
+auth.json
+cache.json
+preferences.json
+usage.json
+images/
+
+# Local environment files
+.env
+.env.*

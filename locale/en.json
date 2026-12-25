@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Simple Gemini",
+    "description": "Simple Gemini is an unofficial community plugin (not affiliated with Google). It signs in with Google OAuth to an entitled Google AI subscription to add a native gemini provider (text and reasoning, tool calls, image input) and the image_generate tool for image generation and reference-image editing; under Settings → Gemini, manage sign-in, view subscription quota and local usage, and set the proxy and default image model. Requires an eligible Google AI Pro/Ultra or other entitled account; live sign-in and quota remain unverified against a real account."
+  }
+}
